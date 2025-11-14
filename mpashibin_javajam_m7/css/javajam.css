@@ -1,0 +1,283 @@
+body {
+  background-color: #F5F5DC;
+  background-image: url(../images/javabackground.gif);
+  color: #2E0000;
+  font-family: Verdana, Arial, sans-serif;
+}
+
+#wrapper {
+  background-color: #E2D2B0;
+  box-shadow: 3px 3px #2E0000;
+  margin-left: auto; 
+  margin-right: auto;
+  max-width: 2048px;
+  min-width: 960px;
+  width: 80%;  
+}
+
+header {
+  background-color: #D2B48C;
+}
+
+nav {
+  float: left;
+  padding: 10px;
+  text-align: center;
+  width: 160px;
+}
+
+nav {
+  font-weight: bold;
+}
+
+nav > ul {
+  font-size: 1.2em;
+  list-style: none;
+  padding-left: 0px;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a:link {
+  color: #795240;
+}
+
+nav a:visited {
+  color: #A58366;
+}
+
+nav a:focus,
+nav a:hover {
+  color: #F5F5DC;
+}
+
+h1 {
+  background-image: url(../images/javalogo.gif);
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0px;
+  height: 100px;
+  text-indent: -9999px;
+}
+
+h1, h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+h3 {
+  background-color: #E6D6A9;
+  text-transform: uppercase;
+}
+
+#hero {
+  background-image: url(../images/heroroad.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  color: #F5F5DC;
+  height: 300px;
+}
+
+main {
+  background-color: #F5F5DC;
+  display: block;
+  margin-left: 175px;
+  padding: 20px;
+}
+
+main img {
+  float: left;
+  padding-right: 2em;
+}
+
+main > ul {
+  list-style-image: url(../images/marker.gif);
+  list-style-position: inside;
+}
+
+main > article {
+  font-size: 90%;
+  margin-left: 20%;
+  margin-right: 20%;
+  overflow: auto;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+main > article > p {
+  margin-bottom: 0;
+}
+
+table {
+  margin: auto;
+  width: 80%;
+}
+
+td, th {
+  padding: 10px;
+}
+
+th {
+  font-weight: bold;
+}
+
+tr:nth-of-type(odd) {
+  background-color: #D2B48C;
+}
+
+footer {
+  background-color: #D2B48C;
+  color: #000;
+  font-size: .60em;
+  font-style: italic;
+  padding: 10px;
+  text-align: center;
+}
+
+footer a:link {
+  color: #2E0000;
+}
+
+footer a:visited {
+  color: #000;
+}
+
+footer a:focus,
+footer a:hover {
+  color: #F5F5DC;
+}
+
+header, main, nav, footer, figure, figcaption, aside, section, article {
+  display: block;
+}
+
+.mobile {
+  display: none;
+}
+
+.desktop {
+  display: inline;
+}
+
+#myExperience {
+  height: 200px;
+  width: 400px;
+}
+
+label {
+  display: block;
+  float: left;
+  padding-right: 10px;
+  text-align: left;
+  width: 120px;
+}
+
+input, textarea {
+  display: block;
+  margin-bottom: 20px;
+}
+
+input[type=submit] {
+  margin-left: 130px;
+} 
+
+@media only screen and (max-width: 64em) {
+  body {
+    margin: 0;
+    background-color: #D2B48C;
+    background-image: none;
+  }
+
+  #wrapper {
+    box-shadow: none;
+    min-width: 0;
+    width: auto;
+  }
+
+  h1 {
+    margin: 0;
+    background-image: url(../images/javalogomobile.gif);
+  }
+
+  main {
+    margin-left: 0;
+  }
+
+  nav {
+    float: none;
+    padding: 0;
+    width: auto;
+  }
+
+  nav > ul {
+    text-align: center;
+  }
+
+  nav > ul > li {
+    display: inline;
+    padding: 0em .75em 0em .75em;
+  }
+}
+
+@media only screen and (max-width: 37.5em) {
+  nav > ul > li {
+    background-color: #F5F5DC;
+    box-shadow: 2px 2px #330000;
+    display: inline-block;
+    font-size: 120%;
+    margin: 1%;
+    padding: 2.5%;
+    text-align: center;
+    width: 5em;
+  }
+
+  nav a {
+    display: block;
+  }
+
+  nav a:hover {
+    color: #333300;
+  }
+
+  main a:link {
+    color: #FFF;
+  }
+
+  main a:visited {
+    color: #EAEAEA;
+  }
+
+  nav a:hover {
+    color: #FFD700;
+  }
+
+  article {
+    margin: 0;
+  }
+
+  article img {
+    display: none;
+  }
+
+  #hero {
+    height: auto;
+  }
+
+  label {
+    float: none;
+    text-align: left;
+  }
+
+  input[type="submit"] {
+    margin-left: 0;
+  }
+
+  .mobile {
+    display: inline;
+  }
+  
+  .desktop {
+    display: none;
+  }
+}
